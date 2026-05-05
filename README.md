@@ -1,16 +1,15 @@
-## Hi there 👋
+# Parsa Lalianpour
 
-<!--
-**parlali/parlali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior full-stack developer and financial technologist based in London.
 
-Here are some ideas to get you started:
+I build financial software, AI-enabled analysis tools, trading infrastructure, ERP systems, and cloud applications. My work spans product architecture, backend systems, frontend applications, data workflows, and domain-heavy financial tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current work includes Val-iQ, an AI copilot for professional analysts combining financial data, analyst workflows, and applied AI for investment research.
+
+## Focus Areas
+
+- Full-stack product engineering with TypeScript, React, Next.js, Node.js, Python, Swift, Rust, and C++
+- Financial systems, trading tools, portfolio analytics, ERP, reporting, and compliance workflows
+- AI-assisted products, tool-calling agents, data pipelines, and analyst-facing automation
+- Cloud architecture, APIs, dashboards, database design, and operational systems
+
